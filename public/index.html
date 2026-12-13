@@ -1,0 +1,20 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>World</title>
+<style>
+body{margin:0;overflow:hidden;background:#92cff7;color:white;font:600 15px system-ui;user-select:none}
+canvas{display:block}header,footer,aside,main,#aim,progress{position:fixed}
+header{top:24px;left:30px;font:bold 26px monospace;letter-spacing:5px;text-shadow:1px 2px 4px #183b4c}
+footer,aside,main,#aim,progress{left:50%;transform:translateX(-50%)}
+footer{bottom:24px}section{display:grid;grid-template-columns:repeat(10,min(8vw,58px));gap:4px}
+button{position:relative;aspect-ratio:1;border:2px solid #ffffff36;border-radius:6px;background:#112532cc;color:white;cursor:pointer}
+button.active{border-color:#ffdf83;background:#554323e0;box-shadow:0 0 0 2px #fff3bf}
+button.pick{outline:3px solid cyan}button img{width:70%;image-rendering:pixelated;box-shadow:3px 4px #0004}
+small,b{position:absolute;text-shadow:1px 1px 2px black}small{left:3px;top:1px}b{bottom:2px;right:4px}
+aside,main{top:38%;background:#0d2436e8;padding:24px 32px;border-radius:14px;text-align:center}
+main{top:22%}h1{letter-spacing:6px;margin:0 0 16px}p{color:#cde0ec}
+#aim{top:50%;transform:translate(-50%,-50%);font:24px monospace;text-shadow:0 1px 3px black;pointer-events:none}
+progress{top:54%;width:100px;height:7px;accent-color:#ffd77a}
+</style>
+<header>WORLD</header><div id="aim">+</div><progress hidden></progress>
+<aside><h1>WORLD</h1>클릭해서 탐험 시작<p>WASD 이동 · Space 점프 · E 가방 · Esc 일시정지</p>왼쪽 길게 채굴 · 오른쪽 줍기 / 설치 · 1–0 선택</aside>
+<main hidden>가방<p>옮길 칸과 받을 칸을 차례로 클릭하세요 · E 닫기</p><section></section></main>
+<footer><section></section></footer><script type="module" src="/main.js"></script></html>
